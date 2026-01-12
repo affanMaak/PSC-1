@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743039385554",
+    "project_id": "psc-1-63d3a",
+    "storage_bucket": "psc-1-63d3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743039385554:android:2c9b0856492f217c67120b",
+        "android_client_info": {
+          "package_name": "com.psc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC21jWpmELyHB7q6mGIwb6M4aHDAyLT7IQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
